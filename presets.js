@@ -402,8 +402,8 @@ const CHOICES_COMMANDS = [
 	{ id: '275', label: 'Cue 256', cmd: 'Cue:256' },
 ]
 
-var ids_num = 278
-for (var i = 256; i < 4096; i++) {
+var ids_num = 279
+for (var i = 257; i < 4096; i++) {
     CHOICES_COMMANDS.push({ id: ''+ids_num, label: 'Cue '+i, cmd: 'Cue:'+i })
 	ids_num++
 }
